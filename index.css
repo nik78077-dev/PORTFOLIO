@@ -1,0 +1,226 @@
+
+ html{
+      scroll-behavior: smooth;
+    }
+
+body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+    }
+   
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background: #111;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      animation: fadeInDown 1s ease;
+
+    }
+    header .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #f9b233;
+    }
+    header nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+    header nav ul li {
+      margin-left: 30px;
+    }
+    header nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+      
+    }
+    header nav ul li a:hover {
+      color: #f9b233;
+    }
+
+    /* Hero */
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 80px 60px;
+      background: linear-gradient(90deg, #111 50%, #f9b233 50%);
+    }
+    .hero-text {
+      max-width: 50%;
+      animation: fadeInLeft 1s ease;
+    }
+    .hero-text h1 {
+      font-size: 50px;
+      text-transform:capitalize;
+      margin: 15px 0;
+    }
+    .hero-text h1 span {
+      color: #f9b233;
+    }
+    .hero-text p {
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+    .hero-text button {
+      background: #f9b233;
+      border: none;
+      border-radius: 12px;
+      padding: 12px 28px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 16px;
+      transition: transform 0.3s;
+    }
+    .hero-text button:hover {
+      transform: scale(1.1);
+    }
+    .hero img {
+      width: 500px;
+      border-radius: 15px;
+      border: 5px solid #fff;
+      box-shadow: 0 0 20px rgba(0,0,0,0.4);
+      animation: fadeInRight 1s ease;
+    }
+
+    /* About */
+    .about {
+      padding: 80px 60px;
+      display: flex;
+      gap: 40px;
+      align-items: center;
+    }
+    .about img {
+      width: 250px;
+      border: 4px solid #f9b233;
+      border-radius: 10px;
+      animation: fadeInLeft 1s ease;
+    }
+    .about-text {
+      max-width: 600px;
+      animation: fadeInRight 1s ease;
+    }
+    .about-text h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #f9b233;
+    }
+    .btn {
+       background: #f9b233;
+      border-radius:  12px;
+      padding: 12px 28px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 16px;
+      transition: transform 0.3s;
+      text-decoration: none;
+      color: #1a1a1a;
+
+    }
+   
+
+    /* Skills */
+    .skills {
+      padding: 80px 60px;
+      background: #1a1a1a;
+      animation: fadeInUp 1s ease;
+    }
+    .skills h2 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 40px;
+      color: #f9b233;
+    }
+    .skill {
+      margin-bottom: 10px;
+    }
+    .skill span {
+      font-weight: bold;
+    }
+    .bar {
+      background: #333;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-top: 8px;
+    }
+    .bar div {
+      height: 15px;
+      background: #f9b233;
+      width: 0;
+    }
+
+    /* Contact */
+    .contact {
+      padding: 80px 60px;
+      animation: fadeInUp 1s ease;
+    }
+    .contact h2 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 40px;
+      color: #f9b233;
+    }
+    form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    input, textarea {
+      padding: 12px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+    button {
+      background: #f9b233;
+      border: none;
+      padding: 12px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 10.3s;
+    }
+    button:hover {
+      transform: scale(1.05);
+    }
+
+    /* Animations */
+    @keyframes fadeInLeft {
+      from { opacity: 0; transform: translateX(-50px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes fadeInRight {
+      from { opacity: 0; transform: translateX(50px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(50px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-50px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero, .about {
+        flex-direction: column;
+        text-align: center;
+      }
+      .hero-text, .about-text {
+        max-width: 100%;
+      }
+    }
